@@ -1,0 +1,114 @@
+{
+    "id": 7556,
+    "type": "message",
+    "date": "2025-11-19T14:49:23",
+    "date_unixtime": "1763552963",
+    "edited": "2025-11-19T14:51:44",
+    "edited_unixtime": "1763553104",
+    "from": "Веб-стандарты",
+    "from_id": "channel1004401501",
+    "author": "Vadim Makeev",
+    "photo": "photos/photo_6124@19-11-2025_14-49-23.jpg",
+    "photo_file_size": 108210,
+    "width": 1920,
+    "height": 1080,
+    "text": [
+        {
+            "type": "bold",
+            "text": "Многоуровневое расписание на современном CSS."
+        },
+        " Нильс Биндер показывает, как с помощью grid, subgrid, ",
+        {
+            "type": "code",
+            "text": "round()"
+        },
+        " и ",
+        {
+            "type": "code",
+            "text": "mod()"
+        },
+        " построить расписание, где время точно ложится в строки, потоки остаются выровненными, а индикаторы времени и заголовки работают со скролл-анимацией. Подробный разбор структуры, вычислений и приёмов для сложных таймлайнов. ",
+        {
+            "type": "hashtag",
+            "text": "#css"
+        },
+        " ",
+        {
+            "type": "hashtag",
+            "text": "#layout"
+        },
+        "\n\n",
+        {
+            "type": "link",
+            "text": "https://9elements.com/blog/building-a-multi-stage-timetable-with-modern-css-using-grid-subgrid-round-and-mod/"
+        },
+        ""
+    ],
+    "text_entities": [
+        {
+            "type": "bold",
+            "text": "Многоуровневое расписание на современном CSS."
+        },
+        {
+            "type": "plain",
+            "text": " Нильс Биндер показывает, как с помощью grid, subgrid, "
+        },
+        {
+            "type": "code",
+            "text": "round()"
+        },
+        {
+            "type": "plain",
+            "text": " и "
+        },
+        {
+            "type": "code",
+            "text": "mod()"
+        },
+        {
+            "type": "plain",
+            "text": " построить расписание, где время точно ложится в строки, потоки остаются выровненными, а индикаторы времени и заголовки работают со скролл-анимацией. Подробный разбор структуры, вычислений и приёмов для сложных таймлайнов. "
+        },
+        {
+            "type": "hashtag",
+            "text": "#css"
+        },
+        {
+            "type": "plain",
+            "text": " "
+        },
+        {
+            "type": "hashtag",
+            "text": "#layout"
+        },
+        {
+            "type": "plain",
+            "text": "\n\n"
+        },
+        {
+            "type": "link",
+            "text": "https://9elements.com/blog/building-a-multi-stage-timetable-with-modern-css-using-grid-subgrid-round-and-mod/"
+        },
+        {
+            "type": "plain",
+            "text": ""
+        }
+    ],
+    "reactions": [
+        {
+            "type": "emoji",
+            "count": 23,
+            "emoji": "🔥"
+        },
+        {
+            "type": "emoji",
+            "count": 9,
+            "emoji": "👍"
+        },
+        {
+            "type": "emoji",
+            "count": 2,
+            "emoji": "❤"
+        }
+    ]
+}
