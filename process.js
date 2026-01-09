@@ -2,11 +2,16 @@
 
 import fs from 'fs-extra';
 import path from 'path';
-import { chain } from 'stream-chain';
-import { parser } from 'stream-json';
-import { pick } from 'stream-json/filters/Pick.js';
-import { streamArray } from 'stream-json/streamers/StreamArray.js';
+import streamChain from 'stream-chain';
+import streamJson from 'stream-json';
+import streamJsonPick from 'stream-json/filters/Pick.js';
+import streamJsonArray from 'stream-json/streamers/StreamArray.js';
 import winston from 'winston';
+
+const { chain } = streamChain;
+const { parser } = streamJson;
+const { pick } = streamJsonPick;
+const { streamArray } = streamJsonArray;
 
 // Импорт вспомогательных модулей
 import { convertToMarkdown } from './lib/markdown.js';

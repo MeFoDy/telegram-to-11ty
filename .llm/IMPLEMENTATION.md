@@ -46,11 +46,17 @@
 
 import fs from 'fs-extra';
 import path from 'path';
-import { chain } from 'stream-chain';
-import { parser } from 'stream-json';
-import { pick } from 'stream-json/filters/Pick.js';
-import { streamArray } from 'stream-json/streamers/StreamArray.js';
+import streamChain from 'stream-chain';
+import streamJson from 'stream-json';
+import streamJsonPick from 'stream-json/filters/Pick.js';
+import streamJsonArray from 'stream-json/streamers/StreamArray.js';
 import winston from 'winston';
+
+// Деструктуризация для CommonJS модулей
+const { chain } = streamChain;
+const { parser } = streamJson;
+const { pick } = streamJsonPick;
+const { streamArray } = streamJsonArray;
 
 // Импорт вспомогательных модулей
 import { convertToMarkdown } from './lib/markdown.js';
@@ -653,6 +659,26 @@ function escapeYamlString(str) {
    ```
 
 3. Проверить результаты в папке `output/`
+
+## Работа с CommonJS модулями в ESM
+
+Некоторые пакеты (например, stream-chain, stream-json) являются CommonJS модулями и не поддерживают именованные экспорты в ES модулях. Для них используется следующий паттерн:
+
+```javascript
+// Импорт по умолчанию
+import streamChain from 'stream-chain';
+import streamJson from 'stream-json';
+import streamJsonPick from 'stream-json/filters/Pick.js';
+import streamJsonArray from 'stream-json/streamers/StreamArray.js';
+
+// Деструктуризация после импорта
+const { chain } = streamChain;
+const { parser } = streamJson;
+const { pick } = streamJsonPick;
+const { streamArray } = streamJsonArray;
+```
+
+Это позволяет использовать CommonJS модули в ES модулях без ошибок типа "Named export not found".
 
 ## Преимущества использования ES модулей
 
